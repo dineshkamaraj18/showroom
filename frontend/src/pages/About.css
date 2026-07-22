@@ -1,0 +1,129 @@
+.about-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.about-page__hero {
+  padding: 80px 0 56px;
+  border-bottom: 1px solid var(--chrome-faint);
+  background: linear-gradient(180deg, rgba(255,90,31,0.04) 0%, transparent 100%);
+}
+
+.about-title {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  color: var(--white);
+  letter-spacing: 0.02em;
+  line-height: 0.9;
+}
+
+.about-subtitle {
+  font-size: 1rem;
+  color: var(--chrome-dim);
+  max-width: 480px;
+  margin-top: 24px;
+  line-height: 1.7;
+}
+
+.about-body {
+  padding: 72px 24px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+/* ——— CARDS ——— */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.about-card {
+  background: var(--asphalt-mid);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-md);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color 0.2s;
+}
+
+.about-card:hover {
+  border-color: rgba(255,90,31,0.3);
+}
+
+.about-card__icon {
+  width: 52px;
+  height: 52px;
+  background: var(--fuel-glow);
+  border: 1px solid rgba(255,90,31,0.2);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fuel);
+}
+
+.about-card__title {
+  font-size: 1.5rem;
+  color: var(--white);
+  letter-spacing: 0.04em;
+}
+
+.about-card__desc {
+  font-size: 0.88rem;
+  color: var(--chrome-dim);
+  line-height: 1.65;
+}
+
+/* ——— STACK ——— */
+.about-stack__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--white);
+  letter-spacing: 0.03em;
+  margin-bottom: 28px;
+}
+
+.about-stack__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stack-chip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--asphalt-mid);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-sm);
+}
+
+.stack-chip__dot {
+  width: 8px;
+  height: 8px;
+  background: var(--chip-color, var(--fuel));
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px var(--chip-color, var(--fuel));
+}
+
+.stack-chip__name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--chrome);
+}
+
+.stack-chip__role {
+  font-size: 0.72rem;
+  color: var(--chrome-dim);
+  margin-top: 1px;
+}
+
+@media (max-width: 768px) {
+  .about-cards, .about-stack__grid {
+    grid-template-columns: 1fr;
+  }
+}

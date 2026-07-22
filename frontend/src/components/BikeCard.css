@@ -1,0 +1,95 @@
+.bike-card {
+  background: var(--asphalt-mid);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  cursor: default;
+}
+
+.bike-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 90, 31, 0.35);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 90, 31, 0.1);
+}
+
+.bike-card__header {
+  position: relative;
+  height: 120px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bike-card__brand-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 36px;
+  height: 36px;
+  background: var(--brand-color, var(--fuel));
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  color: white;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.bike-card__graphic {
+  position: absolute;
+  right: -10px;
+  bottom: 0;
+}
+
+.bike-card__accent-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  opacity: 0.6;
+}
+
+.bike-card__body {
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bike-card__brand {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.bike-card__name {
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  color: var(--white);
+}
+
+.bike-card__price {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--fuel);
+  margin-top: 4px;
+}
+
+.bike-card__showroom {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--chrome-dim);
+  font-size: 0.78rem;
+  margin-top: 2px;
+}

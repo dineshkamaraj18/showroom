@@ -1,0 +1,75 @@
+.showroom-card {
+  background: var(--asphalt-mid);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.showroom-card:hover {
+  border-color: rgba(255, 90, 31, 0.3);
+  transform: translateY(-2px);
+}
+
+.showroom-card__icon {
+  width: 52px;
+  height: 52px;
+  background: var(--fuel-glow);
+  border: 1px solid rgba(255, 90, 31, 0.2);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fuel);
+  flex-shrink: 0;
+}
+
+.showroom-card__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.showroom-card__name {
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  color: var(--white);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.showroom-card__location,
+.showroom-card__phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--chrome-dim);
+}
+
+.showroom-card__count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.showroom-card__count-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  color: var(--fuel);
+  line-height: 1;
+}
+
+.showroom-card__count-label {
+  font-size: 0.65rem;
+  color: var(--chrome-dim);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

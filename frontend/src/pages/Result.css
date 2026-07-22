@@ -1,0 +1,115 @@
+.result-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.result-page__hero {
+  background: linear-gradient(180deg, rgba(255,90,31,0.05) 0%, transparent 100%);
+  border-bottom: 1px solid var(--chrome-faint);
+  padding: 56px 0 40px;
+}
+
+.result-page__title {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: var(--white);
+  letter-spacing: 0.02em;
+}
+
+.result-page__sub {
+  color: var(--chrome-dim);
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+.result-page__body {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  padding-top: 32px;
+  padding-bottom: 80px;
+  align-items: start;
+}
+
+.result-page__sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+/* ——— TABS ——— */
+.result-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--chrome-faint);
+  padding-bottom: 0;
+}
+
+.result-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--chrome-dim);
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.result-tab:hover { color: var(--chrome); }
+.result-tab--active {
+  color: var(--fuel);
+  border-bottom-color: var(--fuel);
+}
+
+.result-tab__count {
+  background: var(--chrome-faint);
+  border-radius: 20px;
+  padding: 1px 8px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.result-tab--active .result-tab__count {
+  background: var(--fuel-glow);
+  color: var(--fuel);
+}
+
+/* ——— RESULTS ——— */
+.result-count {
+  font-size: 0.8rem;
+  color: var(--chrome-dim);
+  margin-bottom: 20px;
+  letter-spacing: 0.04em;
+}
+
+.result-count span {
+  color: var(--fuel);
+  font-weight: 600;
+}
+
+.bikes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.showrooms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .result-page__body {
+    grid-template-columns: 1fr;
+  }
+  .result-page__sidebar {
+    position: static;
+  }
+}

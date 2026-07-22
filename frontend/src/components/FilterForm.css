@@ -1,0 +1,83 @@
+.filter-form {
+  background: var(--asphalt-mid);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.filter-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .filter-form__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .filter-group--wide {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 767px) {
+  .filter-group--wide {
+    grid-column: span 2;
+  }
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--chrome-dim);
+}
+
+.filter-input {
+  background: var(--asphalt);
+  border: 1px solid var(--chrome-faint);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  color: var(--chrome);
+  font-size: 0.88rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.filter-input::placeholder {
+  color: #444;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: var(--fuel);
+  box-shadow: 0 0 0 3px var(--fuel-glow);
+}
+
+.filter-select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+
+.filter-select option {
+  background: var(--asphalt-mid);
+}
+
+.filter-form__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
